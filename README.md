@@ -41,9 +41,12 @@ Understand the split between new and returning customer revenue.
 Evaluate delivery speed by region and by courier to improve customer experience.
 
 🖼️ Dashboard Preview
-Page 1 – Overview
 
-Page 2 – Executive Summary
+### Page 1 – Overview
+![Page 1 - Overview](images/page1-overview.png)
+
+### Page 2 – Executive Summary
+![Page 2 - Executive Summary](images/page2-executive-summary.png)
 
 📊 Key Metrics (KPIs)
 Sales KPIs (Page 1)
